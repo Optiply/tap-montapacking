@@ -857,6 +857,7 @@ class ProductEventsStream(MontapackingStream):
         th.Property("Sku", th.StringType),
         th.Property("ProductId", th.IntegerType),
         th.Property("Created", th.DateTimeType),
+        th.Property("Event", th.StringType),
     ).to_dict()
 
     def prepare_request(
